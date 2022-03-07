@@ -21,6 +21,12 @@ Wikidata is a free and open knowledge base that can be read and edited by both h
 
 Wikidata also provides support to many other sites and services beyond just Wikimedia projects.
 
+## 2. What is an API?
+
+API is the acronym for Application Programming Interface, that is a software intermediary which allows two different applications to communicate with each other. 
+
+For instance, when you use a mobile app on your phone, the app connects to the Internet and sends data to a server. Then the server retrieves that data, interprets it, performs the necessary actions and sends it back to your phone. Later on, the application interprets this data and presents you with the information you wanted in a readable way. This is what an API is because all of this happens via API.
+
 
 
 
