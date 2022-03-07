@@ -29,6 +29,22 @@ For instance, when you use a mobile app on your phone, the app connects to the I
 
 ![](https://www.cleveroad.com/images/article-previews/40ca78a7a9db7adfb6bb861fc6b8910ae2ef4bb79f5508007d166f01df5c1038.png)
 
+## 3. What is API testing? 
+
+API testing is a type of software testing, which analyzes an API in order to confirm its functionality, security, performance and reliability as expected. These tests are executed directly on the API or as part of integration testing. 
+
+Different types of API testing:
+* Validation Testing
+* Functional testing
+* UI testing
+* Security testing
+* Load testing
+* Runtime and error detection
+* Penetration testing
+* Fuzz testing
+
+
+
 
 
 
