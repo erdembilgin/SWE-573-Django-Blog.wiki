@@ -6,4 +6,13 @@ Moreover, Git also makes collaboration easier because it allows changes by multi
 
 ![](https://miro.medium.com/max/1050/1*A1quE2J2v3ml7n3Zk3TCIA.png)
 
+# 2. Why do you need Git and Github?
+
+* Easy Collaboration — Let multiple developers work on a project where everyone can upload, edit and manage the source code. 
+* Version Tracking — Helps you or team to track and manage changes made in the source code. So you can keep the record of what you or your team members have been doing and you can also revert to any specific version if needed.
+* Branching and Merging — Let’s say you need to work on a new feature for a website. You create a branch so that you won’t affect the main source code. While working on this new feature you get a request to fix an issue on a live website that too before completing this new feature. You create a new branch from the main branch and finish your work and merge this fix branch in the main branch and continue working on your new feature branch and can easily merge this new feature branch in the main branch without worrying about the changes you make in the fix branch. But without Git and Github, it will be very difficult to maintain different copies (main copy, feature copy and fix copy) of your source code.
+
+
+
+
 
