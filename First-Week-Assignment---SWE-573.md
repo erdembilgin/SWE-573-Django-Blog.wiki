@@ -27,6 +27,8 @@ API is the acronym for Application Programming Interface, that is a software int
 
 For instance, when you use a mobile app on your phone, the app connects to the Internet and sends data to a server. Then the server retrieves that data, interprets it, performs the necessary actions and sends it back to your phone. Later on, the application interprets this data and presents you with the information you wanted in a readable way. This is what an API is because all of this happens via API.
 
+![](https://www.cleveroad.com/images/article-previews/40ca78a7a9db7adfb6bb861fc6b8910ae2ef4bb79f5508007d166f01df5c1038.png)
+
 
 
 
