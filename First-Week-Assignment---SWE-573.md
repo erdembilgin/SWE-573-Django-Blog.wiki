@@ -47,9 +47,53 @@ Different types of API testing:
 
 [Wikidata Query Service Page](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples) is a platform that provides information and examples about Wikidata's way of working. **SPARQL** (SPARQL Protocol and RDF Query Language) is a query language for databases. By using this query language, you can communicate with the database by asking questions and getting responses from the database. 
 
+Some of the examples from tests;
 
+* Where in the world is Antwerp:
 
+```
+#defaultView:Map
+SELECT DISTINCT ?settlement ?name ?coor
+WHERE
+{
+   ?subclass_settlement wdt:P279+ wd:Q486972 .
+   ?settlement wdt:P31 ?subclass_settlement ;
+               wdt:P625 ?coor ;
+                rdfs:label ?name .
+   FILTER regex(?name, "Antwerp", "i")
+}
+```
 
+* Largest cities of the world:
+
+```
+#defaultView:BubbleChart
+SELECT DISTINCT ?cityLabel ?population ?gps
+WHERE
+{
+  ?city wdt:P31/wdt:P279* wd:Q515 .
+  ?city wdt:P1082 ?population .
+  ?city wdt:P625 ?gps .
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "en" .
+  }
+}
+ORDER BY DESC(?population) LIMIT 100
+```
+
+* All Wikipedia pages: 
+
+```
+# Get all Wikipedia sites
+SELECT ?item ?itemLabel ?website
+WHERE 
+{
+  #?item wdt:P31 wd:Q10876391.
+  ?item wdt:P856 ?website.
+  ?website wikibase:wikiGroup "wikipedia".
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+}
+```
 
 
 
